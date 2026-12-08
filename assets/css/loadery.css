@@ -1,0 +1,28 @@
+/* ICONICS - strona porównania loaderów */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #f4f1ec; color: #22201d; font: 400 16px/1.6 "Inter Tight", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+h1, h2, p, ol { margin: 0; }
+.lp { max-width: 1440px; margin-inline: auto; padding: clamp(32px, 5vw, 72px) clamp(20px, 4.4vw, 64px); }
+.lp__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 20px 64px; align-items: end; padding-bottom: 32px; border-bottom: 1px solid #cfc6b8; }
+.lp__head img { grid-column: 1 / -1; width: 112px; height: auto; }
+.lp__head h1 { font: 400 clamp(40px, 4.6vw, 72px)/1 "Instrument Serif", serif; letter-spacing: -0.02em; text-wrap: balance; }
+.lp__head h1 em { font-style: italic; }
+.lp__head p { color: #5e5850; }
+.lp__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 28px; margin-top: 40px; padding: 0; list-style: none; }
+.lp__item:first-child { grid-column: 1 / -1; }
+.lp__frame { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #1b1916; }
+.lp__frame iframe { position: absolute; top: 0; left: 0; width: 1440px; height: 900px; border: 0; transform-origin: 0 0; pointer-events: none; }
+.lp__txt { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 24px; padding-top: 16px; border-top: 1px solid #22201d; margin-top: 12px; }
+.lp__txt h2 { font: 400 30px/1.1 "Instrument Serif", serif; }
+.lp__txt p { grid-column: 1; color: #5e5850; font-size: 15px; }
+.lp__act { grid-column: 2; grid-row: 1 / 3; display: flex; align-items: center; gap: 20px; }
+.lp__act button, .lp__act a { min-height: 44px; padding: 0 18px; border: 1px solid #22201d; background: none; color: #22201d; font: 500 14px "Inter Tight", Arial, sans-serif; text-decoration: none; display: inline-flex; align-items: center; cursor: pointer; transition: background-color .3s, color .3s; }
+.lp__act button:hover, .lp__act a:hover { background: #22201d; color: #f4f1ec; }
+.lp__act button:focus-visible, .lp__act a:focus-visible { outline: 2px solid #7a6248; outline-offset: 3px; }
+.lp__foot { margin-top: 48px; padding-top: 20px; border-top: 1px solid #cfc6b8; font-size: 13px; color: #5e5850; }
+.lp__foot a { color: #22201d; }
+@media (max-width: 900px) {
+  .lp__head, .lp__list { grid-template-columns: minmax(0, 1fr); }
+  .lp__txt { grid-template-columns: minmax(0, 1fr); }
+  .lp__act { grid-column: 1; grid-row: auto; margin-top: 10px; }
+}
